@@ -1,0 +1,41 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Local backend data and uploads
+backend/data/
+backend/uploads/
+
+# Firebase credentials and private keys
+*service-account*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+
+# Node and React
+node_modules/
+frontend/dist/
+dist/
+.vite/
+
+# Logs and coverage
+*.log
+.coverage
+htmlcov/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
