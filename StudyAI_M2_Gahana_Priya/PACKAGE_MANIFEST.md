@@ -1,0 +1,52 @@
+# Package manifest
+
+- `README_MILESTONE.md`
+- `CONTRIBUTION_SCOPE.md`
+- `GITHUB_UPLOAD_GUIDE.md`
+- `.env.example`
+- `README.md`
+- `.gitignore`
+- `frontend/package.json`
+- `frontend/package-lock.json`
+- `frontend/index.html`
+- `frontend/vite.config.js`
+- `frontend/src/App.jsx`
+- `frontend/src/main.jsx`
+- `frontend/src/components/EmptyState.jsx`
+- `frontend/src/components/LoadingSpinner.jsx`
+- `frontend/src/components/ProtectedRoute.jsx`
+- `frontend/src/context/AuthContext.jsx`
+- `frontend/src/context/ToastContext.jsx`
+- `frontend/src/layouts/DashboardLayout.jsx`
+- `frontend/src/services/api.js`
+- `frontend/src/styles/index.css`
+- `frontend/src/pages/MaterialsPage.jsx`
+- `frontend/src/pages/MaterialDetailPage.jsx`
+- `frontend/src/pages/SummariesPage.jsx`
+- `frontend/src/pages/FlashcardsPage.jsx`
+- `frontend/src/pages/QuizGeneratorPage.jsx`
+- `frontend/src/pages/QuizAttemptPage.jsx`
+- `frontend/src/pages/QuizResultsPage.jsx`
+- `frontend/src/pages/StudyPlannerPage.jsx`
+- `frontend/src/pages/AnalyticsPage.jsx`
+- `backend/models/__init__.py`
+- `backend/models/schemas.py`
+- `backend/routes/__init__.py`
+- `backend/routes/material_routes.py`
+- `backend/routes/summary_routes.py`
+- `backend/routes/flashcard_routes.py`
+- `backend/routes/quiz_routes.py`
+- `backend/routes/schedule_routes.py`
+- `backend/routes/analytics_routes.py`
+- `backend/services/document_service.py`
+- `backend/services/groq_service.py`
+- `backend/services/scheduler_service.py`
+- `docs/PROJECT_OVERVIEW.md`
+- `docs/API_DOCUMENTATION.md`
+
+## Excluded
+- Real `.env` files and credentials
+- Local JSON data files containing user or test records
+- Uploaded study documents
+- Python virtual environment, node_modules, caches and bytecode
+- Generated frontend `dist` output
